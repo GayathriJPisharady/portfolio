@@ -697,7 +697,7 @@ document.addEventListener("DOMContentLoaded", () => {
         },
 
 
-        graphic: {
+               graphic: {
 
             category:
                 "03 · GRAPHIC DESIGN",
@@ -709,42 +709,71 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 {
                     src:
-                        "images/graphic-design/design-01.jpg",
+                        "images/graphic-design/poster-01.jpg",
 
                     caption:
-                        "Event Poster"
+                        "Social Media Poster"
                 },
 
                 {
                     src:
-                        "images/graphic-design/design-02.jpg",
+                        "images/graphic-design/poster-02.png",
 
                     caption:
-                        "Social Media Design"
+                        "Social Media Poster"
                 },
 
                 {
                     src:
-                        "images/graphic-design/design-03.jpg",
+                        "images/graphic-design/poster-03.png",
 
                     caption:
-                        "Certificate / Visual Design"
+                        "Social Media Poster"
                 },
 
                 {
                     src:
-                        "images/graphic-design/design-04.jpg",
+                        "images/graphic-design/poster-04.png",
 
                     caption:
-                        "Event Branding"
+                        "Social Media Poster"
+                },
+
+                {
+                    src:
+                        "images/graphic-design/certificate-01.png",
+
+                    caption:
+                        "Certificate Design"
+                },
+
+                {
+                    src:
+                        "images/graphic-design/certificate-02.png",
+
+                    caption:
+                        "Certificate Design"
+                },
+
+                {
+                    src:
+                        "images/graphic-design/instagram-grid-01.jpeg",
+
+                    caption:
+                        "Instagram Grid"
+                },
+
+                {
+                    src:
+                        "images/graphic-design/hanging-type-01.jpeg",
+
+                    caption:
+                        "Hanging Type Décor Design"
                 }
 
             ]
 
         }
-
-    };
-
 
     /* =========================
        GALLERY
