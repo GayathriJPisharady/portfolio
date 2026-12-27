@@ -775,6 +775,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
+    };
+    
     /* =========================
        GALLERY
     ========================== */
